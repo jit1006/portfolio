@@ -243,7 +243,7 @@ export const portfolioData: PortfolioData = {
         "Seaborn",
       ],
       githubUrl: "https://github.com/jit1006/Skin-scan",
-      liveUrl: "https://huggingface.co/spaces/jkrrana/skin-di",
+      liveUrl: "https://huggingface.co/spaces/jkrrana/skin-disease-detector",
       image: "/images/projects/skinScan.png", // TODO: Add screenshot in public/images/projects/
     },
   ],
