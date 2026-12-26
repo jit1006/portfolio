@@ -323,7 +323,7 @@ export const portfolioData: PortfolioData = {
       subtitle: "Data Analytics & Business Intelligence",
       date: "07/2026",
       description:
-        "Interactive Power BI dashboard designed to analyze e-commerce sales data, cdand uncover insights into sales trends, customer behavior, and product performance.",
+        "Interactive Power BI dashboard designed to analyze e-commerce sales data and uncover insights into sales trends, customer behavior, and product performance.",
       highlights: [
         "Developed an interactive dashboard to monitor key business metrics, including total sales, profit, quantity sold, and average order value (AOV).",
         "Designed KPI cards, bar charts, and donut charts to visualize monthly trends, regional sales, product category performance, and payment preferences.",
