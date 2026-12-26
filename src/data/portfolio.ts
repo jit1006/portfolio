@@ -330,15 +330,27 @@ export const portfolioData: PortfolioData = {
         "Implemented dynamic slicers for quarter and state-wise filtering to enable detailed data exploration and comparative analysis.",
         "Identified key business insights, including clothing accounting for 63% of total units sold and Cash on Delivery (COD) representing 44% of units sold.",
       ],
-      techStack: [
-        "Power BI",
-        "Data Visualization",
-        "Interactive Dashboards",
-      ],
+      techStack: ["Power BI", "Data Visualization", "Interactive Dashboards"],
       githubUrl: "https://github.com/jit1006/PowerBi_Anil_E-Commerce_Dashboard",
       liveUrl:
         "https://app.powerbi.com/reportEmbed?reportId=c03b5b4f-9274-4084-9c72-b4ad034528f1&autoAuth=true&embeddedDemo=true",
       image: "/images/projects/powerBi.png", // TODO: Add screenshot in public/images/projects/
+    },
+    {
+      id: "genai-project",
+      title: "Generative AI Project",
+      subtitle: "AI-Powered Application",
+      date: "Coming Soon",
+      description:
+        "Exploring the power of Generative AI to build intelligent applications that solve real-world problems. My next project is coming very soon. Stay tuned!",
+      highlights: [
+        "Exploring Large Language Models (LLMs) and their real-world applications.",
+        "Planning to integrate Generative AI with modern development technologies.",
+      ],
+      techStack: ["Python", "Generative AI", "LLMs", "LangChain", "RAG"],
+      githubUrl: "",
+      liveUrl: "",
+      image: "/images/projects/genai.png",
     },
   ],
 
