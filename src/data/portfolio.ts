@@ -142,7 +142,8 @@ export const portfolioData: PortfolioData = {
   ],
 
   links: {
-    resume: "https://drive.google.com/file/d/1y34jLqiHv-ON4SavQmQWDbkRKfTAVcHL/view?usp=sharing", // TODO: Place Jitendra Kumar Rana 06O.pdf in public/resume.pdf (or use a Drive link)
+    resume:
+      "https://drive.google.com/file/d/1y34jLqiHv-ON4SavQmQWDbkRKfTAVcHL/view?usp=sharing", // TODO: Place Jitendra Kumar Rana 06O.pdf in public/resume.pdf (or use a Drive link)
     email: "mailto:jitendrarananitbhopal@gmail.com",
     github: "https://github.com/jit1006",
     linkedin: "https://www.linkedin.com/in/jitendra-kumar-rana",
@@ -154,32 +155,92 @@ export const portfolioData: PortfolioData = {
   skills: [
     // Programming Languages (Cyan)
     { name: "C++", icon: "SiCplusplus", category: "language", accent: "cyan" },
-    { name: "JavaScript", icon: "SiJavascript", category: "language", accent: "cyan" },
-    { name: "TypeScript", icon: "SiTypescript", category: "language", accent: "cyan" },
+    {
+      name: "JavaScript",
+      icon: "SiJavascript",
+      category: "language",
+      accent: "cyan",
+    },
+    {
+      name: "TypeScript",
+      icon: "SiTypescript",
+      category: "language",
+      accent: "cyan",
+    },
     { name: "Python", icon: "SiPython", category: "language", accent: "cyan" },
     { name: "SQL", icon: "Database", category: "language", accent: "cyan" },
 
     // Frontend & Backend Frameworks (Mint)
     { name: "React.js", icon: "SiReact", category: "frontend", accent: "mint" },
-    { name: "Tailwind CSS", icon: "SiTailwindcss", category: "frontend", accent: "mint" },
+    {
+      name: "Tailwind CSS",
+      icon: "SiTailwindcss",
+      category: "frontend",
+      accent: "mint",
+    },
     { name: "HTML", icon: "SiHtml5", category: "frontend", accent: "mint" },
     { name: "CSS", icon: "SiCss", category: "frontend", accent: "mint" },
-    { name: "Node.js", icon: "SiNodedotjs", category: "backend", accent: "mint" },
-    { name: "Express.js", icon: "SiExpress", category: "backend", accent: "mint" },
-    { name: "RESTful APIs", icon: "Server", category: "backend", accent: "mint" },
-    { name: "JWT Auth", icon: "SiJsonwebtokens", category: "backend", accent: "mint" },
+    {
+      name: "Node.js",
+      icon: "SiNodedotjs",
+      category: "backend",
+      accent: "mint",
+    },
+    {
+      name: "Express.js",
+      icon: "SiExpress",
+      category: "backend",
+      accent: "mint",
+    },
+    {
+      name: "RESTful APIs",
+      icon: "Server",
+      category: "backend",
+      accent: "mint",
+    },
+    {
+      name: "JWT Auth",
+      icon: "SiJsonwebtokens",
+      category: "backend",
+      accent: "mint",
+    },
 
     // Databases (Teal)
-    { name: "MongoDB", icon: "SiMongodb", category: "database", accent: "teal" },
+    {
+      name: "MongoDB",
+      icon: "SiMongodb",
+      category: "database",
+      accent: "teal",
+    },
     { name: "MySQL", icon: "SiMysql", category: "database", accent: "teal" },
 
     // Machine Learning & Data (Lavender)
-    { name: "TensorFlow / Keras", icon: "SiTensorflow", category: "ml", accent: "lavender" },
-    { name: "Scikit-learn", icon: "SiScikitlearn", category: "ml", accent: "lavender" },
-    { name: "CNN / Xception", icon: "Brain", category: "ml", accent: "lavender" },
+    {
+      name: "TensorFlow / Keras",
+      icon: "SiTensorflow",
+      category: "ml",
+      accent: "lavender",
+    },
+    {
+      name: "Scikit-learn",
+      icon: "SiScikitlearn",
+      category: "ml",
+      accent: "lavender",
+    },
+    {
+      name: "CNN / Xception",
+      icon: "Brain",
+      category: "ml",
+      accent: "lavender",
+    },
     { name: "Pandas", icon: "SiPandas", category: "ml", accent: "lavender" },
     { name: "NumPy", icon: "SiNumpy", category: "ml", accent: "lavender" },
-    { name: "Matplotlib", icon: "BarChart3", category: "ml", accent: "lavender" },
+    {
+      name: "Matplotlib",
+      icon: "BarChart3",
+      category: "ml",
+      accent: "lavender",
+    },
     { name: "Seaborn", icon: "LineChart", category: "ml", accent: "lavender" },
 
     // Tools & Collaboration (Amber)
@@ -192,8 +253,18 @@ export const portfolioData: PortfolioData = {
     // Core CS Coursework (Coral)
     { name: "DSA", icon: "Code2", category: "coursework", accent: "coral" },
     { name: "OS", icon: "Cpu", category: "coursework", accent: "coral" },
-    { name: "DBMS", icon: "HardDrive", category: "coursework", accent: "coral" },
-    { name: "Computer Networks", icon: "Network", category: "coursework", accent: "coral" },
+    {
+      name: "DBMS",
+      icon: "HardDrive",
+      category: "coursework",
+      accent: "coral",
+    },
+    {
+      name: "Computer Networks",
+      icon: "Network",
+      category: "coursework",
+      accent: "coral",
+    },
   ],
 
   projects: [
@@ -245,6 +316,29 @@ export const portfolioData: PortfolioData = {
       githubUrl: "https://github.com/jit1006/Skin-scan",
       liveUrl: "https://huggingface.co/spaces/jkrrana/skin-disease-detector",
       image: "/images/projects/skinScan.png", // TODO: Add screenshot in public/images/projects/
+    },
+    {
+      id: "ecommerce-sales-dashboard",
+      title: "E-Commerce Sales Dashboard",
+      subtitle: "Data Analytics & Business Intelligence",
+      date: "07/2026",
+      description:
+        "Interactive Power BI dashboard designed to analyze e-commerce sales data, cdand uncover insights into sales trends, customer behavior, and product performance.",
+      highlights: [
+        "Developed an interactive dashboard to monitor key business metrics, including total sales, profit, quantity sold, and average order value (AOV).",
+        "Designed KPI cards, bar charts, and donut charts to visualize monthly trends, regional sales, product category performance, and payment preferences.",
+        "Implemented dynamic slicers for quarter and state-wise filtering to enable detailed data exploration and comparative analysis.",
+        "Identified key business insights, including clothing accounting for 63% of total units sold and Cash on Delivery (COD) representing 44% of units sold.",
+      ],
+      techStack: [
+        "Power BI",
+        "Data Visualization",
+        "Interactive Dashboards",
+      ],
+      githubUrl: "https://github.com/jit1006/PowerBi_Anil_E-Commerce_Dashboard",
+      liveUrl:
+        "https://app.powerbi.com/reportEmbed?reportId=c03b5b4f-9274-4084-9c72-b4ad034528f1&autoAuth=true&embeddedDemo=true",
+      image: "/images/projects/powerBi.png", // TODO: Add screenshot in public/images/projects/
     },
   ],
 
